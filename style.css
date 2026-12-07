@@ -108,6 +108,9 @@ img {
 }
 
 .version {
-	font-size: 0.75em;
+	position: absolute;
+	bottom: 16px;
+	right: 20px;
+	font-size: 0.6em;
 	color: #999;
 }
