@@ -106,3 +106,8 @@ img {
     animation: float 6s ease-in-out infinite;
 
 }
+
+.version {
+	font-size: 0.75em;
+	color: #999;
+}
